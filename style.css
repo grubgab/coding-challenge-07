@@ -1,0 +1,190 @@
+/* ===== GENERAL RESET & BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+/* HOVER EFFECT - Navigation */
+nav a:hover {
+  background-color: #e94560;
+}
+
+/* ===== HERO SECTION ===== */
+#hero {
+  background-color: #16213e;
+  color: #ffffff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+#hero h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+#hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+}
+
+#hero h2:last-child {
+  font-size: 1.5rem;
+  color: #e94560;
+}
+
+/* ===== SERVICES SECTION ===== */
+section:not(#hero) {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 60px 40px;
+  background-color: #f4f4f4;
+  flex-wrap: wrap;
+}
+
+.service {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 30px 24px;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service h3 {
+  color: #1a1a2e;
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.service p {
+  color: #555555;
+  line-height: 1.6;
+}
+
+/* HOVER EFFECT - Service blocks */
+.service:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #1a1a2e;
+  color: #aaaaaa;
+  text-align: center;
+  padding: 30px 20px;
+  line-height: 1.8;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  section:not(#hero) {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+  }
+
+  .service {
+    width: 100%;
+    max-width: 400px;
+  }
+
+  #hero {
+    padding: 50px 20px;
+  }
+
+  #hero h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ===== CTA FORM ===== */
+#cta-form {
+  background-color: #16213e;
+  text-align: center;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+#cta-form h3 {
+  color: #ffffff;
+  font-size: 1.3rem;
+}
+
+#headline-input {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 4px;
+  width: 300px;
+  max-width: 90%;
+}
+
+#update-btn {
+  padding: 10px 24px;
+  font-size: 1rem;
+  background-color: #e94560;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#update-btn:hover {
+  background-color: #c73652;
+}
